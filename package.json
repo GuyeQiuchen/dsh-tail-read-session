@@ -1,0 +1,35 @@
+{
+  "name": "@local/tail-read-session",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tail-read long cold session logs instead of decompressing the whole file before opening them.",
+  "license": "MIT",
+  "author": "GuyeQiuchen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuyeQiuchen/dsh-tail-read-session.git"
+  },
+  "homepage": "https://github.com/GuyeQiuchen/dsh-tail-read-session#readme",
+  "bugs": {
+    "url": "https://github.com/GuyeQiuchen/dsh-tail-read-session/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "reader.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

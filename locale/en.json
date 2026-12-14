@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tail-read sessions",
+    "description": "Opens long cold session logs by decompressing only the tail frames; scrolling up loads older frames on demand. Cached projections may trail the log slightly. A missing or far-behind checkpoint, cached values ahead of the log, seeded sessions, and the first message after restart still fall back to a full read."
+  }
+}

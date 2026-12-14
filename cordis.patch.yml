@@ -1,0 +1,7 @@
+- insert:
+    - id: tail-read-session
+      name: '@local/tail-read-session'
+      config:
+        minBytes: 4194304
+        maxProjectionLag: 512
+        debug: false
